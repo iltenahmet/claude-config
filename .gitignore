@@ -1,0 +1,9 @@
+# Ignore everything by default
+*
+
+# But track these
+!.gitignore
+!CLAUDE.md
+!settings.json
+!agents/
+!agents/**
